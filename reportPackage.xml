@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<reportPackage>
+    <dataLevel>offline</dataLevel>
+    <files>
+        <file contentKey="RLFRK33JOMD76OXIYD23UGPMY3ZGGAZ6" name="report" type="report">
+            <links>
+                <link href="/report.xml" method="GET" rel="content" type="application/vnd.sas.report.content" uri="/report.xml"/>
+            </links>
+        </file>
+        <file contentKey="NNYBINXUBSBJV5OI3CK7PU4SZ6KLGLSL" name="basems1.css" type="css">
+            <links>
+                <link href="/css/basems1.css" method="GET" rel="content" type="text/css" uri="/css/basems1.css"/>
+            </links>
+        </file>
+        <file contentKey="APWDY7KROCXQOQB5TRQKEAD3FUXUQAVW" name="highcontrast.css" type="css">
+            <links>
+                <link href="/css/highcontrast.css" method="GET" rel="content" type="text/css" uri="/css/highcontrast.css"/>
+            </links>
+        </file>
+        <file contentKey="3HWQ2GDSSS4MGQTUYUFZWRSZIVDMWJFY" name="ms1.css" type="css">
+            <links>
+                <link href="/css/ms1.css" method="GET" rel="content" type="text/css" uri="/css/ms1.css"/>
+            </links>
+        </file>
+        <file contentKey="OMC7LMMBP5DRNFDS3HVEIRXXUPZXS5DI" name="dd2779.csv" type="data">
+            <links>
+                <link href="/data/dd2779.csv" method="GET" rel="content" type="text/csv" uri="/data/dd2779.csv"/>
+            </links>
+        </file>
+        <file contentKey="ULBMMQ5SGGEMPE3K5EKPEDOXXEVH22WP" name="dd2779index.csv" type="data">
+            <links>
+                <link href="/data/dd2779index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd2779index.csv"/>
+            </links>
+        </file>
+        <file contentKey="IDB5CZ2P576SDWVYORECCMWYVKKM4SLC" name="dd2361.csv" type="data">
+            <links>
+                <link href="/data/dd2361.csv" method="GET" rel="content" type="text/csv" uri="/data/dd2361.csv"/>
+            </links>
+        </file>
+        <file contentKey="RTXJ55EYXWMAICUADLXJ4M63PX33S6BR" name="dd2361index.csv" type="data">
+            <links>
+                <link href="/data/dd2361index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd2361index.csv"/>
+            </links>
+        </file>
+        <file contentKey="S6ZPQCGIEP5R4ER2WZZ35DHJAEU6533C" name="dd3338.csv" type="data">
+            <links>
+                <link href="/data/dd3338.csv" method="GET" rel="content" type="text/csv" uri="/data/dd3338.csv"/>
+            </links>
+        </file>
+        <file contentKey="EC5QBXFAN2UR3SI4TKCV2P4HTQ67P4IH" name="dd3338index.csv" type="data">
+            <links>
+                <link href="/data/dd3338index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd3338index.csv"/>
+            </links>
+        </file>
+        <file contentKey="E3XTLEUPIKI3VUUVPPFZILLDUTTBNLX7" name="dd3320.csv" type="data">
+            <links>
+                <link href="/data/dd3320.csv" method="GET" rel="content" type="text/csv" uri="/data/dd3320.csv"/>
+            </links>
+        </file>
+        <file contentKey="7J3VTNP5K6LX6AO7TSS3526GIOI5SWJC" name="dd3320index.csv" type="data">
+            <links>
+                <link href="/data/dd3320index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd3320index.csv"/>
+            </links>
+        </file>
+        <file contentKey="5WKYDCUGBU7RAHVDOBFLGPQTGUARMBSD" name="dd7863.csv" type="data">
+            <links>
+                <link href="/data/dd7863.csv" method="GET" rel="content" type="text/csv" uri="/data/dd7863.csv"/>
+            </links>
+        </file>
+        <file contentKey="6RXIWKTMREAYLCFDQY5B5DHZ6DGRW6C7" name="dd7863index.csv" type="data">
+            <links>
+                <link href="/data/dd7863index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd7863index.csv"/>
+            </links>
+        </file>
+        <file contentKey="KAYQQC57HR5C3NVBHUCGNTHQWYFZ3WDT" name="dd7863_ZU_RM_KML_POLYGON_COD.gml" type="gml">
+            <links>
+                <link href="/gml/dd7863_ZU_RM_KML_POLYGON_COD.gml" method="GET" rel="content" type="application/gml+xml" uri="/gml/dd7863_ZU_RM_KML_POLYGON_COD.gml"/>
+            </links>
+        </file>
+        <file contentKey="6C4AZRPUHZFXRARNALVKCI3NSIICEUAJ" name="dd4565.csv" type="data">
+            <links>
+                <link href="/data/dd4565.csv" method="GET" rel="content" type="text/csv" uri="/data/dd4565.csv"/>
+            </links>
+        </file>
+        <file contentKey="D6WE3EVKDEEX4VQQERLHI5MJSVJ6P3U3" name="dd4565index.csv" type="data">
+            <links>
+                <link href="/data/dd4565index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd4565index.csv"/>
+            </links>
+        </file>
+        <file contentKey="T2IM6PFFYSI76HOAQMMXST4L3CKPJVNR" name="dd2118.csv" type="data">
+            <links>
+                <link href="/data/dd2118.csv" method="GET" rel="content" type="text/csv" uri="/data/dd2118.csv"/>
+            </links>
+        </file>
+        <file contentKey="Z2NLWC74IA5SDBV7OLT5IJWLWNZN3V3S" name="dd2118index.csv" type="data">
+            <links>
+                <link href="/data/dd2118index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd2118index.csv"/>
+            </links>
+        </file>
+        <file contentKey="5AAF7KFHYZLMDE2BM3LYGTEQQBDX2KIE" name="dd5961.csv" type="data">
+            <links>
+                <link href="/data/dd5961.csv" method="GET" rel="content" type="text/csv" uri="/data/dd5961.csv"/>
+            </links>
+        </file>
+        <file contentKey="F5WK64CTUBOY63RMUUL4CDS6QT3U763Y" name="dd5961index.csv" type="data">
+            <links>
+                <link href="/data/dd5961index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd5961index.csv"/>
+            </links>
+        </file>
+        <file contentKey="VKZLBWO7G7JQQDIXJL3SWHPT345L7CG3" name="dd5913.csv" type="data">
+            <links>
+                <link href="/data/dd5913.csv" method="GET" rel="content" type="text/csv" uri="/data/dd5913.csv"/>
+            </links>
+        </file>
+        <file contentKey="XMPK3ZSJ7WJQLGJLVEJWCPPAWWH24TP4" name="dd5913index.csv" type="data">
+            <links>
+                <link href="/data/dd5913index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd5913index.csv"/>
+            </links>
+        </file>
+        <file contentKey="KWLY7FYZ4B2GVG4TNZFFDLQUWZYENEJL" name="dd5913_ZU_RM_KML_POLYGON_COD.gml" type="gml">
+            <links>
+                <link href="/gml/dd5913_ZU_RM_KML_POLYGON_COD.gml" method="GET" rel="content" type="application/gml+xml" uri="/gml/dd5913_ZU_RM_KML_POLYGON_COD.gml"/>
+            </links>
+        </file>
+        <file contentKey="K7GA5KM4QATG2ASNJU7BVTKD2HRIO4LX" name="dd5829.csv" type="data">
+            <links>
+                <link href="/data/dd5829.csv" method="GET" rel="content" type="text/csv" uri="/data/dd5829.csv"/>
+            </links>
+        </file>
+        <file contentKey="BSD7VXRSBQO3BOFQCSE37HANPAOWTBWF" name="dd5829index.csv" type="data">
+            <links>
+                <link href="/data/dd5829index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd5829index.csv"/>
+            </links>
+        </file>
+        <file contentKey="6C4AZRPUHZFXRARNALVKCI3NSIICEUAJ" name="dd8628.csv" type="data">
+            <links>
+                <link href="/data/dd8628.csv" method="GET" rel="content" type="text/csv" uri="/data/dd8628.csv"/>
+            </links>
+        </file>
+        <file contentKey="D6WE3EVKDEEX4VQQERLHI5MJSVJ6P3U3" name="dd8628index.csv" type="data">
+            <links>
+                <link href="/data/dd8628index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd8628index.csv"/>
+            </links>
+        </file>
+        <file contentKey="E7DJM72DNVR6XNNRVE32N346KHW7AHMP" name="dd8514.csv" type="data">
+            <links>
+                <link href="/data/dd8514.csv" method="GET" rel="content" type="text/csv" uri="/data/dd8514.csv"/>
+            </links>
+        </file>
+        <file contentKey="TWPE4JSB6ZCJGDZZIH7ICSXD2JZKOE3N" name="dd8514index.csv" type="data">
+            <links>
+                <link href="/data/dd8514index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd8514index.csv"/>
+            </links>
+        </file>
+        <file contentKey="WZYIS6LRHV3VTW2M5G4EEKMXCXHTGPNV" name="dd5361_ZU_RM_KML_POLYGON_COD.gml" type="gml">
+            <links>
+                <link href="/gml/dd5361_ZU_RM_KML_POLYGON_COD.gml" method="GET" rel="content" type="application/gml+xml" uri="/gml/dd5361_ZU_RM_KML_POLYGON_COD.gml"/>
+            </links>
+        </file>
+        <file contentKey="ZJDUN4CAYJNJVUXIGNDALL6GEAPKIJ36" name="dd4708.csv" type="data">
+            <links>
+                <link href="/data/dd4708.csv" method="GET" rel="content" type="text/csv" uri="/data/dd4708.csv"/>
+            </links>
+        </file>
+        <file contentKey="YXI3ZJBZQETBFUUBAVF5LNSUQKKKPOBJ" name="dd4708index.csv" type="data">
+            <links>
+                <link href="/data/dd4708index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd4708index.csv"/>
+            </links>
+        </file>
+        <file contentKey="NOHQ7CXAXEBM745VLOAB37O6LOEP7KTA" name="dd4687.csv" type="data">
+            <links>
+                <link href="/data/dd4687.csv" method="GET" rel="content" type="text/csv" uri="/data/dd4687.csv"/>
+            </links>
+        </file>
+        <file contentKey="U6WZZKLONS346454KGE7EHHUWWTVZACK" name="dd4687index.csv" type="data">
+            <links>
+                <link href="/data/dd4687index.csv" method="GET" rel="content" type="text/csv" uri="/data/dd4687index.csv"/>
+            </links>
+        </file>
+        <file contentKey="5ARZ22SXJC47VNSGN6RQGPRHS3XDURH5" name="metadataSupplement" type="resource">
+            <links>
+                <link href="/metadataSupplement.xml" method="GET" rel="content" type="application/vnd.sas.report.metadata.supplement" uri="/metadataSupplement.xml"/>
+            </links>
+        </file>
+        <file contentKey="WIJXEOTGHPKMTDU4YRS25YECDZ2IHK5K" name="packageStatusReport.txt" type="status">
+            <links>
+                <link href="/packageStatusReport.txt" method="GET" rel="content" type="text/plain" uri="/packageStatusReport.txt"/>
+            </links>
+        </file>
+        <file contentKey="QGSACG33OKSTUVF22CYF4AVYNG3J2RG5" name="index.html" type="html">
+            <links>
+                <link href="/index.html" method="GET" rel="content" type="text/html" uri="/index.html"/>
+            </links>
+        </file>
+        <file contentKey="DPDXXRJPQG4IWQFUJQO4QD6AYKVEAV4F" name="packageIndex.html" type="html">
+            <links>
+                <link href="/packageIndex.html" method="GET" rel="content" type="text/html" uri="/packageIndex.html"/>
+            </links>
+        </file>
+        <file contentKey="CMYAWQQHS72YOWVEWLLV77UKHNFK47AD" name="viyafonts.css" type="css">
+            <links>
+                <link href="/css/viyafonts.css" method="GET" rel="content" type="text/css" uri="/css/viyafonts.css"/>
+            </links>
+        </file>
+        <file contentKey="KYD2PSK5ELPTPSLWSYOPAQUUE4O4U3IP" name="settings" type="resource">
+            <links>
+                <link href="/settings.json" method="GET" rel="content" type="application/vnd.sas.attributes" uri="/settings.json"/>
+            </links>
+        </file>
+    </files>
+    <formatLocale>it-IT</formatLocale>
+    <generatedTimeStamp>2025-08-01T08:57:46.177Z</generatedTimeStamp>
+    <id>o_ef1608ab-5b97-48e3-95a9-2947c6983373</id>
+    <links>
+        <link href="/reportPackages/packages/o_ef1608ab-5b97-48e3-95a9-2947c6983373" method="GET" rel="self" type="application/vnd.sas.report.package" uri="/reportPackages/packages/o_ef1608ab-5b97-48e3-95a9-2947c6983373"/>
+        <link href="/reportData/results?reportContentKey=LHVLPIB5JHMD5JU5TJRVAJ7JY3QAL3PF&amp;reportUri=%2Freports%2Freports%2F846a9d13-bc3c-497b-b44f-363fc68ceab8&amp;reportDate=2025-08-01T08%3A57%3A46.177Z" method="POST" rel="requery" responseType="application/vnd.sas.report.results" type="application/vnd.sas.report.query.state" uri="/reportData/results?reportContentKey=LHVLPIB5JHMD5JU5TJRVAJ7JY3QAL3PF&amp;reportUri=%2Freports%2Freports%2F846a9d13-bc3c-497b-b44f-363fc68ceab8&amp;reportDate=2025-08-01T08%3A57%3A46.177Z"/>
+        <link href="/reportData/jobs?reportContentKey=LHVLPIB5JHMD5JU5TJRVAJ7JY3QAL3PF&amp;reportUri=%2Freports%2Freports%2F846a9d13-bc3c-497b-b44f-363fc68ceab8&amp;reportDate=2025-08-01T08%3A57%3A46.177Z" method="POST" rel="requeryJob" responseType="application/vnd.sas.report.data.job" type="application/vnd.sas.report.query.state" uri="/reportData/jobs?reportContentKey=LHVLPIB5JHMD5JU5TJRVAJ7JY3QAL3PF&amp;reportUri=%2Freports%2Freports%2F846a9d13-bc3c-497b-b44f-363fc68ceab8&amp;reportDate=2025-08-01T08%3A57%3A46.177Z"/>
+    </links>
+    <locale>it-IT</locale>
+    <modifiedTimeStamp>2025-08-01T07:01:35.658Z</modifiedTimeStamp>
+    <size>5231441</size>
+    <source>/reports/reports/846a9d13-bc3c-497b-b44f-363fc68ceab8</source>
+    <version>49</version>
+    <warnings>result,limitedInteractivity</warnings>
+</reportPackage>

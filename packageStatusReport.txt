@@ -1,0 +1,411 @@
+Elenco - Classe POD [Geoweb] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Classe POD [GIS] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ambito Territoriale 7
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Ambito Territoriale 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Ambito Territoriale 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Ambito Territoriale 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a campi incrociati - Classe POD [GIS] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a campi incrociati - Classe POD [Geoweb] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - Classe POD [GIS] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - Classe POD [Geoweb] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - CLONATA 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ditta 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Presenza TR Fittizi/SA 7
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Stato Cabina 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Validata 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Rilevata 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Zona 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Input di testo - Operatore 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Input di testo - Cabina 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Cabina 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Mappa con regioni - Zone Urbanistiche 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+  These reasons might only be a problem because of these data complexities:
+    * This object type requires an advanced query.
+
+Valore chiave - Numero CS 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Input di testo - Cabina 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - CLONATA 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ambito Territoriale 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Assenza/Presenza Utenze 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Municipio 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Presenza TR Fittizi/SA 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Stato Workflow 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Zona 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Cabina 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Word cloud - Data Fine Digitalizzazione [8 Weeks] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - CLONATA 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Presenza TR Fittizi/SA 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Assenza/Presenza Utenze 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Municipio 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Stato Workflow 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ambito Territoriale 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Zona 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - Ambito Territoriale 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - Stato Workflow 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a campi incrociati - % CS da Digitalizzare - Bloccata 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a campi incrociati - N. CS da digitalizzare - Bloccata 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - CS TOTALI 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - CLONATA 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco a discesa - Municipio 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco a discesa - Stato Workflow 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco a discesa - Ambito Territoriale 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco a discesa - Zona 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Input di testo - Cabina 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Mappa con regioni - Zone Urbanistiche 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+  These reasons might only be a problem because of these data complexities:
+    * This object type requires an advanced query.
+
+Tabella a elenco - Cabina 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Valore chiave - Numero CS 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Input di testo - Cabina 6
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Tabella a elenco - Cabina 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco a discesa - Zona 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Mappa con regioni - Zone Urbanistiche 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+  These reasons might only be a problem because of these data complexities:
+    * This object type requires an advanced query.
+
+Elenco - CLONATA 7
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco - Presenza TR Fittizi/SA 8
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco - Assenza/Presenza Utenze 5
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco - Municipio 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco - Ambito Territoriale 8
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Elenco - Stato Workflow 7
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Valore chiave - Numero Cabine 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barra dei pulsanti - FLAG_TLC 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+    * This object uses a join.
+
+Word cloud - Data Fine Rilievo [8 Weeks] 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Presenza TR Fittizi/SA 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Assenza/Presenza Utenze 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - CLONATA 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Municipio 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ambito Territoriale 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Zona 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Stato Workflow 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Ambito Territoriale 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Municipio 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - Municipio 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - CS TOTALI 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Presenza TR Fittizi/SA 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Municipio 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ambito Territoriale 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Zona 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Stato Workflow 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Grafico barre 2 misure orizzontale - N. CS con Trasformatore con Utenze 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Grafico barre 2 misure orizzontale - N. CS con Trasformatore 4
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Grafico barre 2 misure orizzontale - N. CS con Trasformatore con Utenze 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - CS TOTALI 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Presenza TR Fittizi/SA 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Municipio 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Ambito Territoriale 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Zona 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Elenco - Stato Workflow 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Grafico barre 2 misure orizzontale - N. CS con Trasformatore 2
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Grafico barre 2 misure orizzontale - N. CS con Trasformatore 3
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Grafico barre 2 misure orizzontale - N. CS con Trasformatore 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Barre - CS TOTALI 1
+  Interactivity for this object is limited for the following reasons:
+    * Automatic actions are not supported.
+
+Tabella a elenco - Cabina 5
+  Interactivity for this object is limited for the following reasons:
+    * The data to support actions could not be retrieved. Query limit exceeded: 10000000+ queries required. Query limit = 20000.
+    * This object is the target of a multiple-selection list control, which can generate a lot of query combinations.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses an aggregate measure.

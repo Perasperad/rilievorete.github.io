@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<metadataSupplement>
+    <tables>
+        <table dataLocale="it_IT" dataSources="ds7" resourceIdentifier="'cas-shared-default','BilancioEnergetico','DB_KPI_RILIEVO','it_IT'" tableModifiedTimeStamp="2025-08-01T07:01:33.931Z">
+            <columns>
+                <column dataType="string" label="STATOWORKFLOW" xref="STATOWORKFLOW"/>
+                <column dataType="string" label="ZONAURBANISTICA" xref="ZONAURBANISTICA"/>
+                <column dataType="string" label="ZONA" xref="ZONA"/>
+                <column dataType="string" label="AMBITOTERRITORIALE" xref="AMBITOTERRITORIALE"/>
+                <column dataType="string" label="FLAG_FITTIZI_SA" xref="FLAG_FITTIZI_SA"/>
+                <column dataType="string" label="SENZA_POD" xref="SENZA_POD"/>
+                <column dataType="string" label="MUNICIPIO" xref="MUNICIPIO"/>
+                <column dataType="string" label="CLONATA" xref="CLONATA"/>
+                <column dataType="double" format="BEST12." label="CS_TOTALI" xref="CS_TOTALI"/>
+                <column dataType="double" format="BEST12." label="CS_CON_TR" xref="CS_CON_TR"/>
+                <column dataType="double" format="BEST12." label="CS_SENZA_TR" xref="CS_SENZA_TR"/>
+                <column dataType="double" format="BEST12." label="CS_CON_TR_NOPOD" xref="CS_CON_TR_NOPOD"/>
+                <column dataType="double" format="BEST12." label="CS_CON_TR_CONPOD" xref="CS_CON_TR_CONPOD"/>
+                <column dataType="double" format="BEST12." label="RILEVATE" xref="RILEVATE"/>
+                <column dataType="double" format="BEST12." label="NON_RILEVATE" xref="NON_RILEVATE"/>
+                <column dataType="double" format="BEST12." label="CS_DIGITALIZZATE" xref="CS_DIGITALIZZATE"/>
+                <column dataType="double" format="BEST12." label="BLOCCATA" xref="BLOCCATA"/>
+                <column dataType="double" format="BEST12." label="DA_RILEVARE" xref="DA_RILEVARE"/>
+                <column dataType="double" format="BEST12." label="IN_RILEVAZIONE" xref="IN_RILEVAZIONE"/>
+                <column dataType="double" format="BEST12." label="IN_DIGITALIZZAZIONE" xref="IN_DIGITALIZZAZIONE"/>
+                <column dataType="double" format="BEST12." label="DA_DIGIT_RILEVATA" xref="DA_DIGIT_RILEVATA"/>
+                <column dataType="double" format="BEST12." label="VALIDATA" xref="VALIDATA"/>
+                <column dataType="double" format="BEST12." label="CS_DA_DIGITALIZZARE" xref="CS_DA_DIGITALIZZARE"/>
+                <column dataType="double" format="BEST12." label="PUNTIFORNITURA_ULTSETT" xref="PUNTIFORNITURA_ULTSETT"/>
+                <column dataType="double" format="BEST12." label="PUNTIFORNITURA" xref="PUNTIFORNITURA"/>
+                <column dataType="double" format="BEST12." label="NUMERO_LINEE_ULTSETT" xref="NUMERO_LINEE_ULTSETT"/>
+                <column dataType="double" format="BEST12." label="NUMERO_LINEE" xref="NUMERO_LINEE"/>
+                <column dataType="double" format="BEST12." label="CABINE" xref="CABINE"/>
+                <column dataType="double" format="BEST12." label="CABINE_ULTSETT" xref="CABINE_ULTSETT"/>
+                <column dataType="double" format="BEST12." label="POD" xref="POD"/>
+                <column dataType="double" format="BEST12." label="POD_ULTSETT" xref="POD_ULTSETT"/>
+                <column dataType="double" format="BEST12." label="SPORTELLI_ULTSETT" xref="SPORTELLI_ULTSETT"/>
+                <column dataType="double" format="BEST12." label="SPORTELLI" xref="SPORTELLI"/>
+                <column dataType="double" format="BEST12." label="SPOR_ISPEZIONATI_No" xref="SPOR_ISPEZIONATI_No"/>
+                <column dataType="double" format="BEST12." label="SPOR_ISPEZIONATI_Si" xref="SPOR_ISPEZIONATI_Si"/>
+                <column dataType="double" format="BEST12." label="SportelliNuovi_IspezionatiNo" xref="SportelliNuovi_IspezionatiNo"/>
+                <column dataType="double" format="BEST12." label="SportelliNuovi_IspezionatiSi" xref="SportelliNuovi_IspezionatiSi"/>
+                <column dataType="double" format="BEST12." label="POD_Centralizzata" xref="POD_Centralizzata"/>
+                <column dataType="double" format="BEST12." label="POD_Colonna_MONTANTE" xref="POD_Colonna_MONTANTE"/>
+                <column dataType="double" format="BEST12." label="POD_Singola" xref="POD_Singola"/>
+                <column dataType="string" label="TABELLA" xref="TABELLA"/>
+                <column dataType="date" format="DATE9" label="DATA_RILIEVO_FIN" xref="DATA_RILIEVO_FIN"/>
+                <column dataType="date" format="DATE9" label="FINE_DIGIT" xref="FINE_DIGIT"/>
+                <column dataType="string" label="CLASSE_POD_GEOWEB" xref="CLASSE_POD_GEOWEB"/>
+                <column dataType="string" label="CLASSE_POD_GIS" xref="CLASSE_POD_GIS"/>
+                <column dataType="double" format="BEST12." label="LINEE" xref="LINEE"/>
+                <column dataType="double" format="BEST12." label="MEDIA_POD_GIS" xref="MEDIA_POD_GIS"/>
+                <column dataType="double" format="BEST12." label="POD_MEDIA_GEOWEB" xref="POD_MEDIA_GEOWEB"/>
+            </columns>
+        </table>
+        <table dataLocale="it_IT" dataSources="ds2036" resourceIdentifier="'cas-shared-default','BilancioEnergetico','CS_KPI_RILIEVO','it_IT'" tableModifiedTimeStamp="2025-08-01T07:01:35.658Z">
+            <columns>
+                <column dataType="string" label="CS" xref="CS"/>
+                <column dataType="double" format="BEST12." label="COD_CABINA" xref="COD_CABINA"/>
+                <column dataType="double" format="BEST12." label="NUMERO_TR" xref="NUMERO_TR"/>
+                <column dataType="double" format="BEST12." label="NUMERO_POD" xref="NUMERO_POD"/>
+                <column dataType="double" format="BEST12." label="STATO_CABINA_GIS" xref="STATO_CABINA_GIS"/>
+                <column dataType="string" label="ZONA1" xref="ZONA1"/>
+                <column dataType="string" label="ZONAURBANISTICA" xref="ZONAURBANISTICA"/>
+                <column dataType="string" label="STATOWORKFLOW" xref="STATOWORKFLOW"/>
+                <column dataType="string" label="AMBITOTERRITORIALE" xref="AMBITOTERRITORIALE"/>
+                <column dataType="datetime" format="DATETIME0" label="DATA_RILIEVO" xref="DATA_RILIEVO"/>
+                <column dataType="string" label="RILEVATA" xref="RILEVATA"/>
+                <column dataType="datetime" format="DATETIME0" label="DATA_FINE_RILIEVO" xref="DATA_FINE_RILIEVO"/>
+                <column dataType="string" label="VALIDATA" xref="VALIDATA"/>
+                <column dataType="datetime" format="DATETIME0" label="DATA_VALIDAZIONE" xref="DATA_VALIDAZIONE"/>
+                <column dataType="string" label="STATO_CABINA" xref="STATO_CABINA"/>
+                <column dataType="datetime" format="DATETIME0" label="DATA_DIGITALIZZAZIONE" xref="DATA_DIGITALIZZAZIONE"/>
+                <column dataType="string" label="OPERATORE" xref="OPERATORE"/>
+                <column dataType="string" label="BLOCCO_CABINA" xref="BLOCCO_CABINA"/>
+                <column dataType="string" label="FLAG_RILEVAZIONE" xref="FLAG_RILEVAZIONE"/>
+                <column dataType="string" label="FLAG_DIGITALIZZAZIONE" xref="FLAG_DIGITALIZZAZIONE"/>
+                <column dataType="string" label="SENZA_POD" xref="SENZA_POD"/>
+                <column dataType="string" label="FLAG_FITTIZI_SA" xref="FLAG_FITTIZI_SA"/>
+                <column dataType="string" label="MUNICIPIO" xref="MUNICIPIO"/>
+                <column dataType="double" format="BEST12." label="POD_GEOWEB" xref="POD_GEOWEB"/>
+                <column dataType="double" format="BEST12." label="SPORTELLI" xref="SPORTELLI"/>
+                <column dataType="string" label="TIPO_COSTRUZIONE" xref="TIPO_COSTRUZIONE"/>
+                <column dataType="string" label="FK_DITTA" xref="DITTA"/>
+                <column dataType="string" label="INDIRIZZO" xref="INDIRIZZO"/>
+                <column dataType="string" label="FLAG_TLC" xref="FLAG_TLC"/>
+                <column dataType="string" label="CLONATA" xref="CLONATA"/>
+                <column dataType="date" format="DDMMYY8" label="Data Fine Primo Rilievo" xref="Data Fine Primo Rilievo"/>
+                <column dataType="string" label="FLAG_TAB" xref="FLAG_TAB"/>
+            </columns>
+        </table>
+        <table dataLocale="it_IT" dataSources="ds6464" resourceIdentifier="'cas-shared-default','BilancioEnergetico','CS_TLC_MA_NON_IN_GIS','it_IT'" tableModifiedTimeStamp="2025-05-07T07:38:30.577Z">
+            <columns>
+                <column dataType="double" format="BEST20." label="CABINA_SECONDARIA" xref="CABINA_SECONDARIA"/>
+                <column dataType="string" label="QUADRO_INSTALLATO" xref="QUADRO_INSTALLATO"/>
+                <column dataType="date" format="DATE9" label="DATA_ATTIVAZIONE" xref="DATA_ATTIVAZIONE"/>
+                <column dataType="date" format="DATE9" label="DATA_INT_ALLINEATI_SU_GIS" xref="DATA_INT_ALLINEATI_SU_GIS"/>
+                <column dataType="double" format="BEST12." label="COD_CABINA" xref="COD_CABINA"/>
+                <column dataType="date" format="DATE9" label="DATA_RILEVAZIONE" xref="DATA_RILEVAZIONE"/>
+                <column dataType="date" format="DATE9" label="DATA_DIGITALIZZAZIONE" xref="DATA_DIGITALIZZAZIONE"/>
+                <column dataType="double" format="BEST20." label="DATA RILIEVO POST DATA TLC" xref="DATA_RILIEVO_POST_DATA_TLC"/>
+                <column dataType="string" label="INT TLC IN GIS" xref="INT_TLC_IN_GIS"/>
+            </columns>
+        </table>
+        <table dataLocale="it_IT" dataSources="ds6524" resourceIdentifier="GeneratedResource-ge7209" tableModifiedTimeStamp="2025-08-01T07:01:35.658Z">
+            <columns/>
+        </table>
+        <table dataLocale="it_IT" dataSources="ds8345" resourceIdentifier="'cas-shared-default','BilancioEnergetico','ZU_GTO','it'" tableModifiedTimeStamp="2025-05-29T10:04:40.837Z">
+            <columns>
+                <column dataType="string" label="ZONA_UNITA" xref="ZONA_UNITA"/>
+                <column dataType="string" label="ZONAURBANISTICA" xref="ZONAURBANISTICA"/>
+                <column dataType="double" format="BEST12." label="CX_MUNICIPIO" xref="CX_MUNICIPIO"/>
+                <column dataType="string" label="SEDE" xref="SEDE"/>
+                <column dataType="string" label="AMBITOTERR" xref="AMBITOTERR"/>
+                <column dataType="string" label="NOME_ZONA_URBANISTICA" xref="NOME_ZONA_URBANISTICA"/>
+                <column dataType="string" label="MUNICIPIO" xref="MUNICIPIO"/>
+                <column dataType="string" label="GTO" xref="GTO"/>
+                <column dataType="double" format="BEST12." label="SHAPE_Length" xref="SHAPE_Length"/>
+                <column dataType="double" format="BEST12." label="SHAPE_Area" xref="SHAPE_Area"/>
+            </columns>
+        </table>
+        <table dataLocale="it_IT" dataSources="ds8407" resourceIdentifier="GeneratedResource-ge8461" tableModifiedTimeStamp="2025-08-01T07:01:35.658Z">
+            <columns/>
+        </table>
+    </tables>
+    <version>2</version>
+</metadataSupplement>
